@@ -1,0 +1,18 @@
+{
+	"name": "Hugo SEO",
+	"platform": "npm",
+	"description": "Hugo module that adds target and rel attributes to external links, and titles to links and images.",
+	"accent": "#FDBA74",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.trunkcode.com/products/hugo-seo/",
+	"topics": [
+		"external-links",
+		"hugo",
+		"hugo-module",
+		"seo"
+	],
+	"license": "Apache-2.0"
+}
