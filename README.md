@@ -1,6 +1,8 @@
-# Hugo Seo
+![Hugo SEO](https://raw.githubusercontent.com/trunkcode/hugo-seo/main/.github/assets/banner.png)
 
-[Hugo](https://gohugo.io/) module adds the following attributes on the markup.
+Hugo module that adds target and rel attributes to external links, and titles to links and images.
+
+Features:
 
 - `target` and `rel` attribute on external link
 - `title` attribute on link and image elements
